@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋 What's up?</h1>
 
 <h3 align="center">
-I'm Arthur Moura, a Software Development student passionate about technology and problem-solving.
+I'm Arthur Moura, a Software Development formed passionate about technology and problem-solving.
 </h3>
 
 ---
